@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Arpan Kumar Nayak - Academic Portfolio</title>
+    <style>
+        /* Modern Reset & Base Styles */
+        :root {
+            --primary-color: #0f172a;
+            --accent-color: #0284c7;
+            --accent-hover: #0369a1;
+            --text-main: #334155;
+            --text-muted: #64748b;
+            --bg-body: #f8fafc;
+            --bg-card: #ffffff;
+            --border-color: #e2e8f0;
+            --shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-body);
+            color: var(--text-main);
+            line-height: 1.6;
+            padding: 2rem 1rem;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        /* Profile Header */
+        header {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 2.5rem;
+            margin-bottom: 2rem;
+            box-shadow: var(--shadow);
+        }
+
+        h1 {
+            font-size: 2.25rem;
+            color: var(--primary-color);
+            margin-bottom: 0.25rem;
+        }
+
+        .subtitle {
+            font-size: 1.1rem;
+            color: var(--accent-color);
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .affiliation {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .badges {
+            display: flex;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+        }
+
+        .badge {
+            background-color: #e0f2fe;
+            color: #0369a1;
+            padding: 0.25rem 0.75rem;
+            border-radius: 9999px;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+
+        /* Main Section Cards */
+        .card {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: var(--shadow);
+        }
+
+        h2 {
+            font-size: 1.35rem;
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.25rem;
+        }
+
+        /* Grid Layouts */
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+        }
+
+        .grid-item {
+            background-color: var(--bg-body);
+            padding: 1rem;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+        }
+
+        .grid-item h3 {
+            font-size: 1rem;
+            color: var(--primary-color);
+            margin-bottom: 0.25rem;
+        }
+
+        /* Lists & Metrics */
+        ul {
+            list-style: none;
+        }
+
+        ul.styled-list li {
+            position: relative;
+            padding-left: 1.25rem;
+            margin-bottom: 0.5rem;
+        }
+
+        ul.styled-list li::before {
+            content: "•";
+            color: var(--accent-color);
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+
+        .timeline-item {
+            margin-bottom: 1rem;
+        }
+
+        .timeline-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .timeline-role {
+            font-weight: 600;
+            color: var(--primary-color);
+        }
+
+        .timeline-org {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        /* Links Section */
+        .link-buttons {
+            display: flex;
+            gap: 0.75rem;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--bg-body);
+            color: var(--text-main);
+            text-decoration: none;
+            padding: 0.5rem 1rem;
+            border-radius: 6px;
+            border: 1px solid var(--border-color);
+            font-weight: 500;
+            font-size: 0.9rem;
+            transition: all 0.2s ease;
+        }
+
+        .btn:hover {
+            border-color: var(--accent-color);
+            color: var(--accent-color);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 600px) {
+            body {
+                padding: 1rem 0.5rem;
+            }
+            header, .card {
+                padding: 1.5rem;
+            }
+            h1 {
+                font-size: 1.75rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Header Section -->
+    <header>
+        <h1>Dr. Arpan Kumar Nayak</h1>
+        <div class="subtitle">Assistant Professor in Physics | Materials Scientist & Educator</div>
+        <div class="affiliation">
+            Department of Education in Science and Mathematics (DESM)<br>
+            Regional Institute of Education (RIE), NCERT, Mysuru, India
+        </div>
+        <div class="badges">
+            <span class="badge">Top 2% Scientist Worldwide</span>
+            <span class="badge">Ph.D. IIT Kharagpur</span>
+            <span class="badge">110+ Publications</span>
+        </div>
+    </header>
+
+    <!-- Executive Summary -->
+    <section class="card">
+        <h2>About Me</h2>
+        <p>An academic, researcher, and educator specializing in functional nanostructured materials, sustainable energy conversion/storage, and advanced physics pedagogy. Recognized among the World’s Top 2% Scientists (Stanford University / AD Scientific Index) with an extensive research footprint in supercapacitors, electrocatalytic water splitting, and environmental remediation.</p>
+    </section>
+
+    <!-- Research Focus -->
+    <section class="card">
+        <h2>Core Focus Areas</h2>
+        <div class="grid-2">
+            <div class="grid-item">
+                <h3>Functional Nanomaterials</h3>
+                <p style="font-size: 0.9rem; color: var(--text-muted);">Synthesis and characterization of nanostructured oxides, sulfides, and heterostructures.</p>
+            </div>
+            <div class="grid-item">
+                <h3>Energy Conversion & Storage</h3>
+                <p style="font-size: 0.9rem; color: var(--text-muted);">Supercapacitors, battery materials, electrocatalytic water splitting, and hydrogen production.</p>
+            </div>
+            <div class="grid-item">
+                <h3>Environmental Remediation</h3>
+                <p style="font-size: 0.9rem; color: var(--text-muted);">Photocatalytic degradation of pollutants, water purification, and waste-derived activated carbon systems.</p>
+            </div>
+            <div class="grid-item">
+                <h3>Pedagogy & Digital Integration</h3>
+                <p style="font-size: 0.9rem; color: var(--text-muted);">Physics education, open educational resources, and integration of modern digital tools in higher education.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Academic Appointments -->
+    <section class="card">
+        <h2>Academic Appointments</h2>
+        <div class="timeline-item">
+            <div class="timeline-role">Assistant Professor in Physics</div>
+            <div class="timeline-org">Regional Institute of Education (NCERT), Mysuru, India</div>
+        </div>
+        <div class="timeline-item">
+            <div class="timeline-role">Former Assistant Professor in Physics</div>
+            <div class="timeline-org">Vellore Institute of Technology (VIT), Vellore, India</div>
+        </div>
+        <div class="timeline-item">
+            <div class="timeline-role">Research Professor</div>
+            <div class="timeline-org">Konkuk University, Seoul, South Korea</div>
+        </div>
+        <div class="timeline-item">
+            <div class="timeline-role">Postdoctoral Researcher</div>
+            <div class="timeline-org">Hanyang University, Seoul, South Korea</div>
+        </div>
+    </section>
+
+    <!-- Education -->
+    <section class="card">
+        <h2>Education</h2>
+        <div class="timeline-item">
+            <div class="timeline-role">Ph.D. in Materials Science</div>
+            <div class="timeline-org">Materials Science Centre, Indian Institute of Technology (IIT) Kharagpur, India</div>
+        </div>
+    </section>
+
+    <!-- Scholarly Metrics & Highlights -->
+    <section class="card">
+        <h2>Scholarly Highlights</h2>
+        <ul class="styled-list">
+            <li><strong>110+ Research Publications</strong> in peer-reviewed international journals.</li>
+            <li><strong>12+ Edited Volumes/Books</strong> published with Elsevier, IOP, Springer, CRC Press, and IOR.</li>
+            <li><strong>Editor-in-Chief:</strong> <em>International Research Journal of Multidisciplinary Technovation</em> and <em>Bulletin of Scientific Research</em>.</li>
+            <li><strong>Grants & Funding:</strong> Recipient of DST Start-up Research Grant (SRG) and basic science research grants.</li>
+        </ul>
+    </section>
+
+    <!-- Profiles & Verification Links -->
+    <section class="card">
+        <h2>Academic Profiles</h2>
+        <div class="link-buttons">
+            <a href="https://orcid.org/0000-0002-8864-813X" target="_blank" rel="noopener" class="btn">ORCID</a>
+            <a href="https://scholar.google.co.in/citations?user=CeBmBbwAAAAJ&hl=en" target="_blank" rel="noopener" class="btn">Google Scholar</a>
+            <a href="https://www.scopus.com/authid/detail.uri?authorId=8632753500" target="_blank" rel="noopener" class="btn">Scopus</a>
+            <a href="https://www.researchgate.net/profile/Arpan_Nayak" target="_blank" rel="noopener" class="btn">ResearchGate</a>
+            <a href="https://riemysore.ac.in/node/3390" target="_blank" rel="noopener" class="btn">Institutional Webpage</a>
+        </div>
+    </section>
+
+</div>
+
+</body>
+</html>
